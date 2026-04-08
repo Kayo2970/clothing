@@ -15,19 +15,19 @@ export default function ContactPage() {
             </p>
 
             <div className="space-y-8 mb-16">
-              <div>
+              <div className="flex flex-col gap-2">
                 <p className="font-sans text-xs tracking-[0.12em] uppercase text-text-primary mb-2">Address</p>
                 <p className="font-sans text-sm font-light text-text-secondary">
                   14 Savile Row<br />London, W1S 3JN<br />United Kingdom
                 </p>
               </div>
-              <div>
+              <div className="flex flex-col gap-2">
                 <p className="font-sans text-xs tracking-[0.12em] uppercase text-text-primary mb-2">Email</p>
                 <p className="font-sans text-sm font-light text-text-secondary">
                   concierge@maison.com
                 </p>
               </div>
-              <div>
+              <div className="flex flex-col gap-2">
                 <p className="font-sans text-xs tracking-[0.12em] uppercase text-text-primary mb-2">Hours</p>
                 <p className="font-sans text-sm font-light text-text-secondary">
                   Mon–Sat, 10:00–18:00
@@ -42,12 +42,12 @@ export default function ContactPage() {
                 <div className="flex flex-col gap-2">
                   <label className="font-sans text-xs tracking-[0.12em] uppercase text-text-secondary">Full Name</label>
                   <input type="text" className="bg-bg-primary w-full p-4 text-sm font-sans text-text-primary border border-transparent focus:border-accent outline-none" placeholder="Julian Anderson" />
-                </div}
+                </div>
                 <div className="flex flex-col gap-2">
                   <label className="font-sans text-xs tracking-[0.12em] uppercase text-text-secondary">Email Address</label>
                   <input type="email" className="bg-bg-primary w-full p-4 text-sm font-sans text-text-primary border border-transparent focus:border-accent outline-none" placeholder="julian@example.com" />
-                </div}
-              </div}
+                </div>
+              </div>
               <div className="flex flex-col gap-2">
                 <label className="font-sans text-xs tracking-[0.12em] uppercase text-text-secondary">Subject</label>
                 <select className="bg-bg-primary w-full p-4 text-sm font-sans text-text-primary border border-transparent focus:border-accent outline-none appearance-none">
@@ -56,11 +56,11 @@ export default function ContactPage() {
                   <option>Appointment Request</option>
                   <option>Press/Collaborations</option>
                 </select>
-              </div}
+              </div>
               <div className="flex flex-col gap-2">
                 <label className="font-sans text-xs tracking-[0.12em] uppercase text-text-secondary">Message</label>
                 <textarea rows={5} className="bg-bg-primary w-full p-4 text-sm font-sans text-text-primary border border-transparent focus:border-accent outline-none" placeholder="How may we assist you?"></textarea>
-              </div}
+              </div>
               <button type="button" className="w-full bg-accent text-bg-primary font-sans text-xs tracking-[0.12em] uppercase py-5 hover:bg-accent-hover transition-colors mt-4">
                 Send Message
               </button>

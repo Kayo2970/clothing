@@ -18,7 +18,7 @@ interface CartState {
   totalItems: () => number;
 }
 
-export const useCartStore = create(
+export const useCartStore = create<CartState>()(
   persist(
     (set, get) => ({
       items: [],

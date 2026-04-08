@@ -3,8 +3,6 @@ import Link from "next/link";
 import { useCartStore } from "@/store/useCartStore";
 
 const products = [
-
-const products = [
   {
     id: 1,
     name: "The Draper",
