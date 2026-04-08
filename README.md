@@ -11,6 +11,10 @@ This platform is built on Next.js 14 and features an ultra-premium, dark-themed 
 - **Product Detail Page (`/collections/[slug]`)**: In-depth product showcases demonstrating construction details, materials (e.g., Loro Piana fabrics), and fitting options.
 - **Bespoke Fitting (`/bespoke`)**: A dedicated consultation booking flow for the London atelier.
 - **Lookbook (`/lookbook`)**: Seasonal editorial spreads (Autumn-Winter / Resort) featuring large typography and high-fashion photography.
+- **Our Story (`/our-story`)**: Brand heritage, philosophy, and the history of the Savile Row atelier.
+- **Journal (`/journal`)**: Editorial essays and articles on tailoring, fabric, and style.
+- **Contact (`/contact`)**: Communication hub for bespoke inquiries and appointment requests.
+- **Client Services**: Technical guides and policies including `/size-guide`, `/care-guide`, `/shipping`, `/returns`, `/privacy`, and `/terms`.
 
 ## Tech Stack
 - **Framework:** Next.js (App Router)

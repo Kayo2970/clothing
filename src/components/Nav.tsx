@@ -2,10 +2,12 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { useCartStore } from "@/store/useCartStore";
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const totalItems = useCartStore((state) => state.totalItems());
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60);
@@ -88,7 +90,7 @@ export default function Nav() {
             >
               <CartIcon />
               <span className="absolute -top-1 -right-1 w-4 h-4 bg-accent text-bg-primary font-sans text-[9px] font-medium rounded-full flex items-center justify-center">
-                0
+                {totalItems}
               </span>
             </button>
             {/* Mobile menu toggle */}

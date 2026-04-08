@@ -1,5 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+import { useCartStore } from "@/store/useCartStore";
+
+const products = [
 
 const products = [
   {
@@ -36,6 +39,7 @@ const products = [
 
 export default function ProductPage({ params }: { params: { slug: string } }) {
   const product = products.find(p => p.slug === params.slug) || products[0];
+  const addItem = useCartStore((state) => state.addItem);
 
   return (
     <div className="bg-bg-primary pt-24 min-h-screen">
@@ -81,7 +85,15 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 max-w-lg mt-auto pb-10">
-             <button className="flex-1 bg-accent text-bg-primary font-sans text-xs tracking-[0.12em] uppercase py-5 px-6 hover:bg-accent-hover transition-colors cursor-pointer text-center">
+             <button
+               onClick={() => addItem({
+                 id: product.id,
+                 name: product.name,
+                 price: product.price,
+                 image: product.image
+               })}
+               className="flex-1 bg-accent text-bg-primary font-sans text-xs tracking-[0.12em] uppercase py-5 px-6 hover:bg-accent-hover transition-colors cursor-pointer text-center"
+             >
                Add to Bag
              </button>
              <Link href="/bespoke" className="flex-1 text-center border border-text-primary/30 text-text-primary font-sans text-xs tracking-[0.12em] uppercase py-5 px-6 hover:border-accent hover:text-accent transition-colors">
